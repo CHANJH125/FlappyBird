@@ -1,0 +1,611 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@media only screen and (max-width: 768px) {
+    /* header ul{
+        display: none;
+    }
+
+    header h1{
+        left: 50%;
+        transform:translateX(-50%);
+    }
+
+    header .above{
+        right: 50%;
+        transform:translateX(-50%);
+    } */
+}
+
+
+.Aue {
+    font-size: 80px;
+    margin-bottom: 0px;
+}
+
+.UE .ok {
+    font-size: 30px;
+    text-align: center;
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+.UE .FMI {
+    font-size: 40px;
+    border-color: blue;
+}
+
+header {
+    background-color: rgb(0, 0, 0);
+    height: 90px;
+    width: 100%;
+    position: relative;
+}
+
+h1 {
+    color: white;
+    margin-left: 100px;
+    padding-top: 20px;
+    font-size: 50px;
+   
+}
+
+header ul {
+    position: absolute;
+    right: 5vw;
+    top: 0;
+    line-height: 80px;
+
+}
+
+header li {
+    display: inline;
+    margin-right: 4vw;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+.UE {
+    background-color: antiquewhite;
+    color: white;
+    height: 95vh;
+    background-image: url("img/UE_IMG.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.8;
+
+}
+
+.UE h2 {
+    font: size 60px;
+}
+
+.UE p {
+    color: #FEF7E6;
+    font-size: 18px;
+    margin: 25px 0;
+}
+
+.UE a {
+    color: white;
+    text-decoration: none;
+    border: 1px solid#ACACAC;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.Features {
+    border: 10px dotted darkmagenta;
+    margin: 30px 330px 30px 10px;
+}
+
+.Features h1 {
+    font-size: 50px;
+    color: blue;
+    margin: 0px 50px 30px 20px;
+}
+
+.Features h2 {
+    font-size: 40px;
+    color: purple;
+}
+
+.Features p {
+    font-size: 30px;
+    color: darkviolet;
+    margin-right: 40px;
+}
+
+.AU {
+    border: 10px dotted lightslategray;
+    margin: 30px 600px 30px 10px;
+}
+
+.AU h1 {
+    font-size: 50px;
+    color: darkslategray;
+    margin: 0px 50px 30px 20px;
+}
+
+.AU p {
+    font-size: 30px;
+    color: grey;
+    margin-right: 120px;
+    margin-left: 30px;
+}
+
+.Advantages {
+    border: 10px dotted lightblue;
+    margin: 30px 350px 30px 10px;
+}
+
+.Advantages h1 {
+    font-size: 50px;
+    color: darkblue;
+    margin: 0px 50px 30px 20px;
+}
+
+.Advantages h2 {
+    font-size: 40px;
+    color: lightskyblue;
+}
+
+.Advantages p {
+    font-size: 30px;
+    color: darkturquoise;
+    margin-right: 40px;
+    margin-left: 30px;
+}
+
+.Unity {
+    font-size: 50px;
+    text-align: left;
+    color: lightsteelblue;
+    padding-top: 10px;
+    padding-bottom: 0px;
+    padding-left: 20px;
+    margin: 0px 40px 10px 20px;
+}
+
+.Logo {
+    color: darkslategrey;
+    font-size: 40px;
+    padding-bottom: auto;
+    border-bottom: 2px solid black;
+    margin: 20px 1500px 10px 20px;
+}
+
+.Hi {
+    font-size: 28px;
+    color: rgb(28, 61, 133);
+    margin: 20px 50px 20px 20px;
+}
+
+.Logo2 {
+    color: darkslategrey;
+    border-bottom: 2px solid black;
+    margin: 20px 1300px 20px 20px;
+    font-size: 40px;
+    padding-bottom: auto;
+}
+
+.experiencetype {
+    color: rgb(12, 102, 102);
+    font-size: 30px;
+    margin: 20px 1100px 10px 20px;
+}
+
+.This,
+.nobody,
+.then,
+.ready,
+.firstredo,
+.secondredo,
+.end {
+    font-size: 26px;
+    color:rgb(28, 61, 133);
+    margin: 10px 50px 10px 20px;
+}
+
+.list
+
+a {
+    color: rgb(118, 33, 33);
+    font-style: italic;
+}
+
+a:hover {
+    color: blue;
+}
+
+.please,
+.game,
+.em,
+.no {
+    color: black;
+}
+
+.img,
+.img2 {
+    max-width: 100%;
+    height: auto;
+}
+
+.above {
+    font-size: 25px;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+
+.above a:hover {
+    color: lightskyblue;
+}
+
+.TSY {
+    font-size: 50px;
+    color: white;
+    margin-left: 50px;
+    padding-top: 20px;
+}
+
+.Field {
+    font-size: 90px;
+    color: lightgoldenrodyellow;
+    margin: -350px 600px 140px 600px;
+    text-align: left;
+}
+
+.UT {
+    font-size: 40px;
+    color: darkblue;
+    margin: 40px 40px 100px 70px;
+    text-align: left;
+}
+
+.img3 {
+    margin: 40px 10px 10px 30px;
+    text-align: left;
+    padding-left: 500px;
+}
+
+.Journey {
+    font-size: 100px;
+    color: lightgoldenrodyellow;
+    margin: -300px 600px 200px 650px;
+    text-align: left;
+}
+
+.img4 {
+    margin: 20px 100px 0px 0px;
+    text-align: left;
+    padding-left: 530px;
+}
+
+.RF {
+    font-size: 30px;
+    color: white;
+    margin: -55px 50px 50px 80px;
+}
+
+.RF a {
+    font-style: italic;
+    font-size: 40px;
+    color: lightblue;
+    margin-left: 10px;
+}
+
+.RF a:hover {
+    color: pink;
+}
+
+.Our {
+    font-size: 55px;
+    color: white;
+    margin: 10px 10px 20px 10px;
+    text-align: center;
+    border-top:10px dotted black;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.RPV {
+    margin: 30px 100px 50px 30px;
+    text-align: center;
+}
+
+
+.REFERENCE {
+    margin: 50px 720px 30px 30px;
+}
+
+.FAU {
+    text-align: left;
+    font-size: 60px;
+    color: darkblue;
+    margin-right: 800px;
+    border-bottom: 5px solid black;
+    margin-left: 800px;
+    padding-right: 0px;
+
+}
+
+.LT {
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    margin: 50px 350px 60px 350px;
+}
+
+
+.FMI2 {
+    border: 3px solid cornflowerblue;
+    margin: 10px 30px;
+    font-size: 50px;
+}
+
+.FL {
+    margin: -30px 300px 40px 50px;
+    padding-left:20px;
+}
+
+.FL #failure {
+    font-size: 60px;
+    color: darkblue;
+    margin-bottom: 10px;
+    margin-left: 70px;
+    margin-top: -65px;
+
+}
+
+.FL img{ 
+    padding-top: 100px;
+}
+
+.FL p {
+    font-size: 30px;
+    color:lightblue;
+    margin: 40px 10px 30px 70px;
+    padding-right: 40px;
+}
+
+.FL .img5 {
+    margin-left: 70px;
+    padding-bottom: 20px;
+}
+
+.SC {
+    margin: 100px 300px 40px 50px;
+    padding-left:20px;
+}
+
+.SC #success {
+    font-size: 60px;
+    color: darkblue;
+    margin-top: -63px;
+    margin-left: 70px;
+}
+
+.SC p {
+    font-size: 30px;
+    color:lightblue;
+    margin: 40px 10px 30px 70px;
+    padding-right: 40px;
+}
+
+.IP {
+    margin: 100px 300px 40px 50px;
+    padding-left:20px;
+}
+
+.IP #improve {
+    font-size: 60px;
+    color: darkblue;
+    margin-top: -63px;
+    margin-left: 70px;
+}
+
+.IP p {
+    font-size: 30px;
+    color:lightblue;
+    margin: 40px 10px 30px 70px;
+    padding-right: 40px;
+}
+
+.JR .BG1{
+    text-align: center;
+    margin-left: 100px; 
+}
+
+.JR #create {
+    font-size: 70px;
+    margin: -260px 60px 300px 20px;
+    text-align: center;
+    color: white;
+}
+
+
+.JR p {
+    font-size: 43px;
+    margin-left: 150px;
+    color: white;
+    padding-right: 200px;
+    text-align: center;
+    margin-bottom: 90px;
+    margin-top: -60px;
+}
+
+.SP .BG2 {
+    margin-left: 400px;
+}
+
+.SP h2 {
+    font-size: 90px;
+    margin-left: 900px;
+    color: white;
+    margin-right: 500px;
+    text-align: center;
+    margin-top: -540px;
+    margin-bottom: 200px;
+}
+
+.SP p {
+    margin-left: 200px;
+    font-size: 40px;
+    color: white;
+    margin-right: 200px;
+    text-align: center;
+    padding-bottom: 50px;
+    
+}
+
+.SP .img8{
+    text-align: center;
+    margin-left: 130px;
+}
+
+.Welcome {
+    margin-left: 40px;
+}
+
+.Are {
+    margin-top: 50px;
+    max-width: 100%;
+    color: darkblue;
+}
+
+.img6 {
+    margin: 80px 40px 20px 40px;
+    padding-left: 400px;
+    padding-right: 80px;
+    text-align: left;
+}
+
+.table table {
+    margin-top: 40px;
+    margin-left: 100px;
+}
+
+.table th {
+    font-size: 40px;
+    color: black;
+    padding: 10px;
+
+}
+
+.table p {
+    font-size: 40px;
+    padding: 10px 20px;
+}
+
+.table .td1 {
+    color: darkblue;
+}
+
+.table .td2 {
+    color: darkred;
+}
+
+.Click {
+    font-size: 40px;
+    color: lightblue;
+    margin-left: 100px;
+    padding-top: 40px;
+    margin-bottom: 30px;
+}
+
+
+ul {
+    list-style-type: none;
+    padding: 5px 10px;
+    text-align: right;
+    position: fixed;
+    margin: 0px 10px 10px 20px;
+}
+
+.menu {
+    visibility: hidden;
+}
+
+.menu ul {
+    list-style-type: none;
+    padding: 5px 55px;
+    text-align: right;
+    position: fixed;
+    margin: 0px 10px 10px 20px;
+}
+
+.AI {
+    font-size: 40px;
+    margin:auto;
+    color: darkblue;
+}
+
+.name {
+    font-size: 40px;
+    color: darkblue;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.name2 {
+    font-size: 30px;
+    margin: 20px 30px;
+    padding : 20px 30px;
+    color: darkslateblue;
+}
+
+.ASH .Logo4 {
+    color: white;
+    font-size: 60px;
+}
+
+.ASH .above4{
+    font-size: 30px;
+}
+
+.Logo6 {
+    color:white ;
+}
+
+.FB a {
+    margin: 10px 0px 30px 0px;
+}
+
+.FB .FB1{
+    font-size: 60px;
+    text-align: left;
+    color:white;
+    padding-left: 400px; 
+    padding-top: 50px;
+    margin-bottom: -30px;
+}
+
+.FB .FB2 {
+    font-size: 60px;
+    text-align: left;
+    padding-left: 1200px;
+    color:white;
+    margin-top: -70px;
+    margin-bottom: 30px;
+
+}
+
+.aboutU table{
+    margin-left: 80px;
+}
+
+
